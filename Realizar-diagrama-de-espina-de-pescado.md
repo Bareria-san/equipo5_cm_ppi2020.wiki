@@ -1,1 +1,1 @@
-![](C:\Users\Bareria-san\Downloads\1.jpg)
+![](https://github.com/Bareria-san/equipo5_cm_ppi2020/blob/master/1.jpg)
