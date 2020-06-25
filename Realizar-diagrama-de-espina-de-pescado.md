@@ -1,0 +1,1 @@
+![](C:\Users\Bareria-san\Downloads\1.jpg)
