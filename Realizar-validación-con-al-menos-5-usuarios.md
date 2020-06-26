@@ -1,1 +1,1 @@
-l
+![](https://github.com/Bareria-san/equipo5_cm_ppi2020/blob/master/validacionesf%201_page-0001.jpg)
