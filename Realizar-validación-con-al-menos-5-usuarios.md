@@ -1,1 +1,1 @@
-[https://github.com/Bareria-san/equipo5_cm_ppi2020/blob/master/validacionesf%202.pdf](https://github.com/Bareria-san/equipo5_cm_ppi2020/blob/master/validacionesf%202.pdf)
+[Validaciones](https://github.com/Bareria-san/equipo5_cm_ppi2020/blob/master/Validaciones.pdf)
