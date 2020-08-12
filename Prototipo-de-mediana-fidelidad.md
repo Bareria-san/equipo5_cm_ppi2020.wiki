@@ -1,0 +1,6 @@
+![](https://github.com/Bareria-san/equipo5_cm_ppi2020/blob/master/Prototipo%201.PNG)
+![](https://github.com/Bareria-san/equipo5_cm_ppi2020/blob/master/Prototipo%202.PNG)
+![](https://github.com/Bareria-san/equipo5_cm_ppi2020/blob/master/Prototipo%203.PNG)
+![](https://github.com/Bareria-san/equipo5_cm_ppi2020/blob/master/Prototipo%204.PNG)
+![](https://github.com/Bareria-san/equipo5_cm_ppi2020/blob/master/Prototipo%205.PNG)
+![](https://github.com/Bareria-san/equipo5_cm_ppi2020/blob/master/Prototipo%206.PNG)
