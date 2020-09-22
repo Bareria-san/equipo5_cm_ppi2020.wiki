@@ -1,2 +1,2 @@
-![](https://github.com/Bareria-san/equipo5_cm_ppi2020/blob/master/Flujo%20de%20tareas%201.PNG)
-![](https://github.com/Bareria-san/equipo5_cm_ppi2020/blob/master/Flujo%20de%20tareas%202.PNG)
+![](https://github.com/Bareria-san/equipo5_cm_ppi2020/blob/master/Wiki/Flujo%20de%20tareas%201.PNG)
+![](https://github.com/Bareria-san/equipo5_cm_ppi2020/blob/master/Wiki/Flujo%20de%20tareas%202.PNG)
