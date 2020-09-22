@@ -1,5 +1,5 @@
-![](https://github.com/Bareria-san/equipo5_cm_ppi2020/blob/master/Mapa%20de%20historias%20de%20usuarios.PNG)
+![](https://github.com/Bareria-san/equipo5_cm_ppi2020/blob/master/Wiki/Mapa%20de%20historias%20de%20usuarios.PNG)
 
-![](https://github.com/Bareria-san/equipo5_cm_ppi2020/blob/master/Mapa%20de%20historias%20de%20usuarios%201.PNG)
+![](https://github.com/Bareria-san/equipo5_cm_ppi2020/blob/master/Wiki/Mapa%20de%20historias%20de%20usuarios%201.PNG)
 
-![](https://github.com/Bareria-san/equipo5_cm_ppi2020/blob/master/Mapa%20de%20historias%20de%20usuarios%202.PNG)
+![](https://github.com/Bareria-san/equipo5_cm_ppi2020/blob/master/Wiki/Mapa%20de%20historias%20de%20usuarios%202.PNG)
