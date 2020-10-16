@@ -1,0 +1,1 @@
+[Validación de usuario 3](https://github.com/Bareria-san/equipo5_cm_ppi2020/blob/Master/Wiki/(validación%203).pdf)
