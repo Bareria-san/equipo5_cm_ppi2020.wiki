@@ -1,0 +1,1 @@
+[Validación de servicios del backend](https://github.com/Bareria-san/equipo5_cm_ppi2020/blob/Master/Wiki/Formato%20de%20validaciones%20del%20servicio%20backend.pdf)
