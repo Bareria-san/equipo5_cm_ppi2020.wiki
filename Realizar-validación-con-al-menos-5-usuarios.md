@@ -1,1 +1,1 @@
-![](https://github.com/Bareria-san/equipo5_cm_ppi2020/blob/master/Wiki/Validaciones.pdf)
+[Validaciones](https://github.com/Bareria-san/equipo5_cm_ppi2020/blob/master/Wiki/Validaciones.pdf)
